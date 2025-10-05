@@ -1,0 +1,115 @@
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+  background-image: linear-gradient(
+      to bottom,
+      rgb(255, 255, 255, 0.4),
+      rgb(255, 255, 255, 0.4)
+    ),
+    url(image/bc.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 150vh;
+  margin: 0;
+  padding: 20px;
+  color: white;
+}
+
+/*Fonts*/
+h1 {
+  margin-bottom: 20px;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Board */
+#game-board {
+  display: grid;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+  padding: 10px;
+  max-width: 1000px;
+  width: 90%;
+}
+
+#game-board {
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+/* Cards */
+.card {
+  aspect-ratio: 1 / 1;
+  background-color: #00bcd4;
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+.card.flipped {
+  background-color: #d766fa;
+}
+
+.card.matched {
+  background-color: #66bb6a;
+  cursor: default;
+}
+
+/* Buttons */
+#level-buttons {
+  margin: 20px 0;
+}
+
+.level-btn,
+.reset-btn {
+  padding: 10px 20px;
+  margin: 0 10px;
+  background-color: #9100d4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.level-btn:hover {
+  background-color: #b14fdf;
+}
+
+.level-btn.active {
+  background-color: #00796b;
+}
+
+.reset-btn {
+  padding: 15px 25px;
+  background-color: #f11395;
+  color: white;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.reset-btn:hover {
+  background-color: #e74aa6;
+}
